@@ -3,7 +3,7 @@
 A modern, responsive personal portfolio built with **React** to showcase my full-stack projects, technical skills, internship experience, and certifications.
 
 ## Live Demo
-Check out the live site here: [Stuti Gupta — Portfolio](https://github.io)
+Check out the live site here: [Stuti Gupta — Portfolio](https://stuti-gupta-portfolio.onrender.com)
 
 ## Preview
 ![Portfolio Preview](./preview/portfolio-home.png)
